@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+openai>=1.55,<3
+pydantic>=2.7,<3
+sentence-transformers>=3.0,<7
+numpy>=1.26,<3
+pypdf>=4.0,<7
