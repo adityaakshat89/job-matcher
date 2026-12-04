@@ -4,7 +4,7 @@ A Streamlit app that turns a multi-turn conversation into structured search cons
 
 **Live demo:** https://job-matcherr.streamlit.app
 
-![App screenshot](image-1.png)
+![App screenshot](image-3.png)
 
 ## How it works
 
@@ -41,6 +41,10 @@ python -m streamlit run app.py
 The key can also be typed into the sidebar field `API Key`. Without any key the app still works using local rules, without AI explanations. The first search downloads the embedding model, so it takes longer.
 
 ## Evals
+
+One live run through `openrouter/free` passed 8/8 cases. Results can vary because the routed model changes.
+
+![Live eval results](image-2.png)
 
 ```bash
 python evals.py             # live if OPENROUTER_API_KEY is set
