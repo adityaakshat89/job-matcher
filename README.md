@@ -44,7 +44,7 @@ The key can also be typed into the sidebar field `API Key`. Without any key the 
 
 One live run through `openrouter/free` passed 8/8 cases. Results can vary because the routed model changes.
 
-![Live eval results](image-2.png)
+![Live eval results](evals.png)
 
 ```bash
 python evals.py             # live if OPENROUTER_API_KEY is set
