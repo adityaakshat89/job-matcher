@@ -2,6 +2,10 @@
 
 A Streamlit app that turns a multi-turn conversation into structured search constraints, hard-filters a job catalogue, ranks what remains against your resume, and explains each match.
 
+**Live demo:** https://job-matcherr.streamlit.app
+
+![App screenshot](image-1.png)
+
 ## How it works
 
 1. **Extraction**: `openrouter/free` proposes an updated `CandidateConstraints`.
